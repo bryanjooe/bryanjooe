@@ -11,7 +11,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-bryanjooe-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bryanjooe)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white)]([PORTFOLIO_URL])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/bryanjoeadams)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/bryanjooe)
 [![Itch.io](https://img.shields.io/badge/Itch.io-Games-0d1117?style=for-the-badge&logo=itch.io&logoColor=FA5C5C)](https://itch.io/profile/bryanjooe)
 [![Email](https://img.shields.io/badge/Email-Say_Hello-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:bryanjoeadams@gmail.com)
 
