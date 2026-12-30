@@ -4,6 +4,14 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=8AB4F8&center=true&vCenter=true&width=720&lines=Building+games+and+interactive+worlds;Engineering+full-stack+products;Exploring+AI+and+federated+learning;Always+learning%2C+always+shipping)](https://git.io/typing-svg)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=3000&pause=1000&color=E6EDF3&center=true&vCenter=true&width=720&lines=Building+games+and+interactive+worlds;Engineering+full-stack+products;Exploring+AI+and+federated+learning;Always+learning%2C+always+shipping)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=17&duration=2500&pause=1000&color=3FB950&background=0D1117&center=false&vCenter=true&width=720&height=45&lines=%3E+Building+games+and+interactive+worlds;%3E+Engineering+full-stack+products;%3E+Exploring+AI+and+federated+learning;%3E+Always+learning%2C+always+shipping)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=2000&pause=600&color=C9D1D9&center=true&vCenter=true&multiline=true&repeat=false&width=720&height=130&lines=Building+games+and+interactive+worlds;Engineering+full-stack+products;Exploring+AI+and+federated+learning;Always+learning%2C+always+shipping)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=23&duration=2800&pause=1100&color=F5F5F5&center=true&vCenter=true&width=760&lines=BUILDING+GAMES+%26+INTERACTIVE+WORLDS;ENGINEERING+FULL-STACK+PRODUCTS;EXPLORING+AI+%26+FEDERATED+LEARNING;ALWAYS+LEARNING.+ALWAYS+SHIPPING.)](https://git.io/typing-svg)
+
 **B.Tech Computer Science & Engineering** · IIITDM Kancheepuram  
 <sub>Game Development · Full-Stack Web · AI & Federated Learning · Competitive Programming</sub>
 
