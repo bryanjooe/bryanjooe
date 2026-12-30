@@ -110,30 +110,30 @@ I build playful, useful software across games, the web, and AI. My current focus
 
 ---
 
-### GitHub at a Glance
+<!-- ### GitHub at a Glance
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=bryanjooe&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&icon_color=8ab4f8&include_all_commits=true" alt="Bryan's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanjooe&layout=compact&hide_border=true&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9" alt="Most used languages" />
-</div>
+</div> -->
 
-<br />
+<!-- <br />
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=bryanjooe&bg_color=0d1117&color=c9d1d9&line=8ab4f8&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph" />
-</div>
+</div> -->
 
-<details>
+<!-- <details>
 <summary><strong>Contribution Snake</strong></summary>
 <br />
 <p align="center">
   <img src="https://raw.githubusercontent.com/bryanjooe/bryanjooe/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph snake" />
 </p>
-</details>
+</details> -->
 
 ---
 
-### Competitive Programming
+<!-- ### Competitive Programming
 
 <div align="center">
   <a href="https://leetcode.com/u/bryanjooe/">
@@ -141,7 +141,7 @@ I build playful, useful software across games, the web, and AI. My current focus
   </a>
   <br />
   <sub><strong>ICPC Participant</strong></sub>
-</div>
+</div> -->
 
 <!-- ### Off the clock
 
